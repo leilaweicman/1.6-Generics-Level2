@@ -1,5 +1,7 @@
 package exercise1;
 
+import common.Person;
+
 public class GenericMethodsFixedApp {
     public static void main(String[] args) {
         GenericMethodsFixed genericMethod = new GenericMethodsFixed();
